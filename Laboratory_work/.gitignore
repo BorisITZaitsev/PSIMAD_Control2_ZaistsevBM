@@ -1,0 +1,19 @@
+# Окружение
+.venv/
+venv/
+
+# Базы данных (у каждого юзера своя)
+data/*.db
+backup/
+
+# Данные Prometheus
+scripts/prometheus-data/
+
+# Бинарники (нельзя пушить exe)
+scripts/*.exe
+
+# Кэш и IDE
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
